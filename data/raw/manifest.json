@@ -1,0 +1,37 @@
+[
+  {
+    "doc_id": "doc_1",
+    "title": "Employment Ordinance, Chapter 57 (Labour Department)",
+    "url": "https://www.labour.gov.hk/eng/legislat/content2.htm",
+    "type": "html",
+    "raw_path": "/home/michael/Pictures/Chatbot/data/raw/doc_1.html"
+  },
+  {
+    "doc_id": "doc_2",
+    "title": "A Concise Guide to the Employment Ordinance (PDF)",
+    "url": "https://www.labour.gov.hk/eng/public/wcp/ConciseGuide/EO_guide_full.pdf",
+    "type": "pdf",
+    "raw_path": "/home/michael/Pictures/Chatbot/data/raw/doc_2.pdf"
+  },
+  {
+    "doc_id": "doc_3",
+    "title": "Labour Department FAQ",
+    "url": "https://www.labour.gov.hk/eng/faq/content.htm",
+    "type": "html",
+    "raw_path": "/home/michael/Pictures/Chatbot/data/raw/doc_3.html"
+  },
+  {
+    "doc_id": "doc_4",
+    "title": "Practical Guide For Operating An Employment Agency",
+    "url": "https://www.labour.gov.hk/eng/public/guide/",
+    "type": "html",
+    "raw_path": "/home/michael/Pictures/Chatbot/data/raw/doc_4.html"
+  },
+  {
+    "doc_id": "doc_5",
+    "title": "Standard Employment Contract for FDH (Immigration Department)",
+    "url": "https://www.immd.gov.hk/eng/forms/forms/id407.html",
+    "type": "html",
+    "raw_path": "/home/michael/Pictures/Chatbot/data/raw/doc_5.html"
+  }
+]
